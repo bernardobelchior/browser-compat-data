@@ -1,5 +1,26 @@
 # @mdn/browser-compat-data release notes
 
+## [v8.1.12](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.12)
+
+November 26, 2026
+
+### Additions
+
+- `javascript.builtins.BigInt.abs` ([#31274](https://github.com/mdn/browser-compat-data/pull/31274))
+- `javascript.builtins.BigInt.cbrt` ([#31274](https://github.com/mdn/browser-compat-data/pull/31274))
+- `javascript.builtins.BigInt.max` ([#31274](https://github.com/mdn/browser-compat-data/pull/31274))
+- `javascript.builtins.BigInt.min` ([#31274](https://github.com/mdn/browser-compat-data/pull/31274))
+- `javascript.builtins.BigInt.pow` ([#31274](https://github.com/mdn/browser-compat-data/pull/31274))
+- `javascript.builtins.BigInt.sign` ([#31274](https://github.com/mdn/browser-compat-data/pull/31274))
+- `javascript.builtins.BigInt.sqrt` ([#31274](https://github.com/mdn/browser-compat-data/pull/31274))
+
+### Statistics
+
+- 2 contributors have changed 1 file with 266 additions and 0 deletions in 1 commit ([`v8.1.11...v8.1.12`](https://github.com/mdn/browser-compat-data/compare/v8.1.11...v8.1.12))
+- 21,230 total features
+- 1,298 total contributors
+- 5,795 total stargazers
+
 ## [v8.1.11](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.11)
 
 November 26, 2026
